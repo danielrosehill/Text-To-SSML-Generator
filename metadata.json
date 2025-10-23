@@ -1,0 +1,5 @@
+{
+  "name": "SSML Prosody Generator",
+  "description": "An application that takes raw text or markdown and uses AI to generate Speech Synthesis Markup Language (SSML) with inferred prosody and emotion, ready for download.",
+  "requestFramePermissions": []
+}
